@@ -121,7 +121,7 @@ streamlit run app.py
 
 ## Author
 
-Ishuti
+Ashwathi K
 
 ## Disclaimer
 
